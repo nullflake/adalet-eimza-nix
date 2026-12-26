@@ -1,0 +1,12 @@
+{
+  "adalet-eimza": {
+    "version": "1.0.17",
+    "url": "https://cdn.uyap.gov.tr/framework/public/adalet-eimza-tray_1.0.17_amd64.deb",
+    "hash": "sha256-l/WPOe3wRywrq2+t93Etr7bqqL0xeE/rsdqV8jHo+2g="
+  },
+  "libakisp11": {
+    "version": "6.8.13",
+    "url": "https://akiskart.bilgem.tubitak.gov.tr/wp-content/uploads/sites/33/2026/10/Akia_linux_6_8_13.deb_.zip",
+    "hash": "sha256-dKDLy+bWvN+ry2KiXLTo8pG6RNmGzIxXNKTj0yRZkqU="
+  }
+}
